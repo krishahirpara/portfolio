@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krisha Hirpara | BCA Graduate &amp; Aspiring Data Analyst</title>
+    <meta
+      name="description"
+      content="Explore the professional portfolio of Krisha Hirpara, a BCA graduate from Surat with Shopify development experience and an interest in Data Analytics, Python, SQL, and technology."
+    />
+    <meta name="author" content="Krisha Hirpara" />
+    <meta name="theme-color" content="#6366F1" />
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Krisha Hirpara | BCA Graduate &amp; Aspiring Data Analyst" />
+    <meta
+      property="og:description"
+      content="Portfolio of Krisha Hirpara — BCA graduate from Surat, Gujarat with Shopify development experience and a growing focus on Data Analytics, Python, SQL, Excel, and Power BI."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Krisha Hirpara | BCA Graduate &amp; Aspiring Data Analyst" />
+    <meta
+      name="twitter:description"
+      content="BCA graduate from Surat with Shopify development experience and a growing focus on Data Analytics."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Typography: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of wrong theme -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('kh-theme');
+          if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#111827] antialiased selection:bg-[#6366F1]/20 selection:text-[#101828] dark:bg-[#0B1120] dark:text-[#F8FAFC] dark:selection:bg-[#6366F1]/30 dark:selection:text-white">
+    <!-- Hidden static form for Netlify Forms detection -->
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="subject" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
