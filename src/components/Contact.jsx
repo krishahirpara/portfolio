@@ -142,7 +142,18 @@ export default function Contact({ onOpenResume }) {
         // Honest behavior: never fake success in local development when no backend is active.
         setStatus('unavailable');
         setFeedback(
-          'Live form submission requires deploying to Netlify (Netlify Forms is pre-configured) or setting VITE_FORMSPREE_ENDPOINT. Your message was not sent yet—please use the direct email option below.'
+          'Live form submission requires setting VITE_FORMSPREE_ENDPOINT (recommended for Vercel) or deploying with Netlify Forms. Your message was not sent yet—please use the direct email option below.'
+        );
+        return;
+      }
+
+      const isVercelHost =
+        typeof window !== 'undefined' && window.location.hostname.endsWith('.vercel.app');
+
+      if (isVercelHost) {
+        setStatus('unavailable');
+        setFeedback(
+          'To enable live form submissions on Vercel, add VITE_FORMSPREE_ENDPOINT in your Vercel Project Environment Variables and redeploy. Your message was not sent yet—please use the direct email option below.'
         );
         return;
       }
@@ -491,7 +502,7 @@ export default function Contact({ onOpenResume }) {
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-xs text-[#64748B] dark:text-[#94A3B8]">
-                  Powered by Netlify Forms in production (or Formspree via env var).
+                  Supports Formspree via <code className="font-mono">VITE_FORMSPREE_ENDPOINT</code> (Vercel) or Netlify Forms.
                 </p>
                 <button
                   type="submit"

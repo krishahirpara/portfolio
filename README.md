@@ -27,11 +27,16 @@ All portfolio data is isolated in `src/data/` so it is easy to keep up to date:
 5. **Certifications**: Add verified certifications to `src/data/certifications.js`.
 6. **Skills**: Move skills from `'learning'` to `'familiar'` in `src/data/skills.js` as proficiency grows.
 
-## Contact Form & Deployment (Netlify)
+## Contact Form & Deployment (Vercel / Netlify)
 
+### Deploy to Vercel (Recommended)
+1. Push this folder to a GitHub repository (or deploy directly with Vercel CLI: `npx vercel --prod`).
+2. Import the repository at [vercel.com/new](https://vercel.com/new) — `vercel.json` is pre-configured with Vite build settings, SPA rewrites, and `/resume.pdf` headers.
+3. *(Optional for live contact form)* Create a free form at [formspree.io](https://formspree.io), copy your endpoint URL, and add `VITE_FORMSPREE_ENDPOINT` under **Project Settings → Environment Variables** in Vercel, then redeploy.
+
+### Deploy to Netlify
 - Pre-configured for **Netlify** via `netlify.toml`, `public/_redirects`, and a static hidden form in `index.html` for **Netlify Forms**.
 - In local development (`localhost`), the contact form intentionally avoids faking success and provides a direct email fallback.
-- Alternatively, set `VITE_FORMSPREE_ENDPOINT` in your environment variables (see `.env.example`) to route submissions through Formspree.
 
 ## Portfolio Assistant ("Ask About Krisha")
 
